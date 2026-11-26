@@ -1,0 +1,53 @@
+# Binaries and build artifacts
+/bin/
+/dist/
+surya-ocr
+compare-checkpoints
+*.prof
+scratch/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go dependency cache
+vendor/
+
+# Models and weight files
+/models/*.gguf
+/models/*.bin
+/models/*.safetensors
+/models/*.pt
+/models/*.onnx
+!/models/.gitkeep
+!/models/README.md
+
+# Python virtual environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Logs and test outputs
+*.log
+output.txt
+coverage.txt
+profile.out
+
